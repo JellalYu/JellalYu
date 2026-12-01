@@ -48,10 +48,10 @@
 
 <!-- AWS-NEWS:START -->
 - [AWS Interconnect - last mile is now generally available with AT&amp;T](https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/)
-- [AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity](https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/)
-- [AWS Quick now catches what changes in your work and follows up the way you would &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/)
-- [New features for AWS Quick include Kiro integration and a shared license](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/)
-- [Find, buy, and pull premium container content on Amazon ECR Public](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content)
+- [Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision](https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes)
+- [Amazon EBS now supports multi-Availability Zone volumes](https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes)
+- [AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/)
+- [Reintroducing AWS Amplify for web apps that go live in under a minute](https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/2020/)
