@@ -47,11 +47,11 @@
 ### 📺 Latest AWS News
 
 <!-- AWS-NEWS:START -->
-- [Amazon Bedrock AgentCore harness now supports Amazon Ergo](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/)
-- [Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/)
-- [Introducing AWS Continuum for software supply chain &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/)
-- [AWS Agent Registry now includes fleet view for centralized agent governance](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/)
-- [Amazon Bedrock AgentCore runtime now supports Strands Box](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/)
+- [AWS Ops Agent code change risk analysis is now generally available](https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/)
+- [Announcing database branching for Amazon Aurora PostgreSQL &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/)
+- [Simplify your network operations with AWS Ops Agent for networking, now available in preview](https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/)
+- [AWS Ops Agent for FinOps &lpar;Preview. Formerly known as AWS FinOps Agent&rpar; now works across your AWS Organization](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/)
+- [Announcing database cluster groups for Amazon Aurora MySQL &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/2020/)
