@@ -47,11 +47,11 @@
 ### 📺 Latest AWS News
 
 <!-- AWS-NEWS:START -->
-- [Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle](https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/)
-- [Account Resolution Center is now available in AWS Support](https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/)
-- [Amazon S3 Tables now support up to 100,000 tables per table bucket](https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/)
-- [Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/)
-- [Amazon Connect Customer supports information extraction for customer emails](https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/)
+- [You can now talk with AWS Quick &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/)
+- [Amazon Redshift simplifies federated permissions setup across multiple warehouses](https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse)
+- [AWS Transform now validates modernized .NET applications &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation)
+- [AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/)
+- [AWS Direct Connect announces maintenance signaling BGP communities](https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/2020/)
