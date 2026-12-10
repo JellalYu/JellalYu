@@ -47,11 +47,11 @@
 ### 📺 Latest AWS News
 
 <!-- AWS-NEWS:START -->
+- [Route 53 Resolver endpoints is now  available on Second Generation Outpost](https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/)
+- [AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/)
 - [You can now talk with AWS Quick &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/)
 - [Amazon Redshift simplifies federated permissions setup across multiple warehouses](https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse)
 - [AWS Transform now validates modernized .NET applications &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation)
-- [AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/)
-- [AWS Direct Connect announces maintenance signaling BGP communities](https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/2020/)
