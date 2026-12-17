@@ -47,11 +47,11 @@
 ### 📺 Latest AWS News
 
 <!-- AWS-NEWS:START -->
-- [Amazon SES now helps identify auto-replies in event notifications](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/)
-- [AWS Identity and Access Management launches Cross Organization Delegation and Access](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/)
-- [Amazon Aurora DSQL now supports savepoints](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/)
-- [Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/)
-- [Amazon WorkSpaces Applications introduces WorkSpaces network optimization](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/)
+- [Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/)
+- [Amazon MWAA Provisioned environments now available in AWS GovCloud &lpar;US&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/)
+- [Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/)
+- [AWS User Experience Customization is now available in the AWS GovCloud &lpar;US&rpar; Regions](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us)
+- [AWS announces Payment Threshold to help customers anticipate unexpected charges](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/2020/)
