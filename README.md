@@ -47,11 +47,11 @@
 ### 📺 Latest AWS News
 
 <!-- AWS-NEWS:START -->
+- [Amazon SES now helps identify auto-replies in event notifications](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/)
 - [AWS Identity and Access Management launches Cross Organization Delegation and Access](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/)
 - [Amazon Aurora DSQL now supports savepoints](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/)
 - [Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/)
 - [Amazon WorkSpaces Applications introduces WorkSpaces network optimization](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/)
-- [Amazon EC2 M8a instances now available in the Europe &lpar;Stockholm&rpar; Region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/2020/)
