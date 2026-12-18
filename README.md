@@ -51,7 +51,7 @@
 - [AWS CloudFormation introduces stack alias to simplify stack renaming](https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/)
 - [Amazon Connect expands Answering Machine Detection to all outbound calls](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/)
 - [Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/)
-- [Amazon MWAA Provisioned environments now available in AWS GovCloud &lpar;US&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/)
+- [Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/2020/)
