@@ -47,11 +47,11 @@
 ### 📺 Latest AWS News
 
 <!-- AWS-NEWS:START -->
+- [Amazon ECS Service Connect now supports FIPS mode for service-to-service communication](https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/)
+- [Upgrade Bring Your Own License &lpar;BYOL&rpar; WorkSpaces in place](https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/)
 - [New AWS experience now places builders in four additional AWS Regions](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/)
 - [Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/)
 - [Amazon EC2 M9g instances are now available in additional regions](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/)
-- [Amazon EC2 C9g instances are now available in additional regions](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/)
-- [AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions](https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/2020/)
