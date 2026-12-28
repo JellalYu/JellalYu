@@ -47,11 +47,11 @@
 ### 📺 Latest AWS News
 
 <!-- AWS-NEWS:START -->
+- [AWS IoT Core now supports P-384 server certificates for custom domains](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/)
+- [AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud &lpar;US-West&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/)
 - [Amazon EC2 M8a instances now available in the Europe &lpar;London&rpar; Region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/)
 - [Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/)
 - [Amazon ECS Service Connect now supports FIPS mode for service-to-service communication](https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/)
-- [Upgrade Bring Your Own License &lpar;BYOL&rpar; WorkSpaces in place](https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/)
-- [New AWS experience now places builders in four additional AWS Regions](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/2020/)
